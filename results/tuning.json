@@ -1,0 +1,47 @@
+{
+ "decision_tree": {
+  "params": {
+   "min_samples_leaf": 20,
+   "max_depth": 24,
+   "criterion": "gini",
+   "class_weight": null
+  },
+  "cv_f1": 0.8079921016652453,
+  "n_configs": 20,
+  "minutes": 2.8
+ },
+ "linear_svm": {
+  "params": {
+   "class_weight": null,
+   "C": 10
+  },
+  "cv_f1": 0.76298944816687,
+  "n_configs": 10,
+  "minutes": 3.7
+ },
+ "random_forest": {
+  "params": {
+   "min_samples_leaf": 20,
+   "max_features": 0.5,
+   "max_depth": 30,
+   "class_weight": "balanced_subsample"
+  },
+  "cv_f1": 0.8219761079166652,
+  "n_configs": 4,
+  "minutes": 5.9
+ },
+ "hist_gb": {
+  "params": {
+   "min_samples_leaf": 20,
+   "max_leaf_nodes": 31,
+   "max_iter": 600,
+   "max_depth": 6,
+   "learning_rate": 0.05,
+   "l2_regularization": 1,
+   "class_weight": null
+  },
+  "cv_f1": 0.8348545606863425,
+  "n_configs": 12,
+  "minutes": 15.0
+ }
+}

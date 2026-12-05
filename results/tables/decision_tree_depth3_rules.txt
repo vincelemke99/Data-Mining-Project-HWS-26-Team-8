@@ -1,0 +1,22 @@
+|--- EVENT_TYPE_Thunderstorm Wind <= 0.50
+|   |--- EVENT_TYPE_Strong Wind <= 0.50
+|   |   |--- path_km <= 0.01
+|   |   |   |--- class: 0
+|   |   |--- path_km >  0.01
+|   |   |   |--- class: 0
+|   |--- EVENT_TYPE_Strong Wind >  0.50
+|   |   |--- WFO_MTR <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- WFO_MTR >  0.50
+|   |   |   |--- class: 0
+|--- EVENT_TYPE_Thunderstorm Wind >  0.50
+|   |--- BEGIN_LON <= -91.06
+|   |   |--- wind_speed_kt <= 49.50
+|   |   |   |--- class: 1
+|   |   |--- wind_speed_kt >  49.50
+|   |   |   |--- class: 0
+|   |--- BEGIN_LON >  -91.06
+|   |   |--- STATE_ILLINOIS <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- STATE_ILLINOIS >  0.50
+|   |   |   |--- class: 0

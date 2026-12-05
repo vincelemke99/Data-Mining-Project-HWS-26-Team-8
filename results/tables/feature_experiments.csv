@@ -1,0 +1,4 @@
+model,f1,f1_std,roc_auc,delta_vs_extended
+hist_gb: magnitude binned,0.8299,0.0133,0.9678,-0.005
+hist_gb: without WFO,0.8009,0.0108,0.9563,-0.034
+hist_gb: without STATE,0.8394,0.0142,0.97,0.0045
